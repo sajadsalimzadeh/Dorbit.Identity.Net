@@ -141,6 +141,7 @@ public class UsersController(
     [HttpPost("Own/ChangePasswordByPassword"), Auth]
     public async Task<CommandResult> ChangePasswordByPasswordAsync([FromBody] AuthChangePasswordByPasswordRequest request)
     {
+        request.UserId = GetUserId();
         await identityService.ChangePasswordByPasswordAsync(request);
         return Succeed();
     }
