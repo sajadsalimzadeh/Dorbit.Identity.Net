@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using Dorbit.Framework.Attributes;
 using Dorbit.Framework.Contracts.Messages;
@@ -47,7 +48,7 @@ public class UserBaseService(
         {
             user.Email = user.Username;
         }
-        else
+        else if (IsCellphoneUsername(user.Username))
         {
             user.Cellphone = user.Username;
         }
@@ -100,7 +101,7 @@ public class UserBaseService(
                 Args = [username, password],
             });
         }
-        else
+        else if (IsCellphoneUsername(username))
         {
             messageManager.Enquee(new MessageSmsRequest()
             {
@@ -110,6 +111,8 @@ public class UserBaseService(
             });
         }
     }
+
+    private static bool IsCellphoneUsername(string username) => Regex.IsMatch(username, @"^09[0-9]{9}$");
 
     public async Task<UserBase> ResetPasswordAsync(UserResetPasswordRequest request)
     {
