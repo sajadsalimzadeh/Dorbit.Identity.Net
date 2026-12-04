@@ -17,9 +17,6 @@ namespace Dorbit.Identity.Entities;
 [Index(nameof(Username), IsUnique = true)]
 public class UserBase : FullEntity
 {
-    [Sequence("seq_user_code", Schema = "identity")]
-    public int Code { get; set; }
-
     [MaxLength(128)]
     public string Name { get; set; }
 
