@@ -1,4 +1,136 @@
-﻿[
+[
+  {
+    "Name": "Panel",
+    "Children": [
+      {
+        "Name": "Panel-Administration",
+        "Children": [
+          {
+            "Name": "Panel-Administration-Users",
+            "Children": [
+              {
+                "Name": "Panel-Administration-Users-View",
+                "Children": [
+                  {
+                    "Name": "User-View"
+                  }
+                ]
+              },
+              {
+                "Name": "Panel-Administration-Users-Save",
+                "Children": [
+                  {
+                    "Name": "User-Save"
+                  },
+                  {
+                    "Name": "Panel-Administration-Users-View"
+                  },
+                  {
+                    "Name": "Role-ViewMinimal"
+                  }
+                ]
+              },
+              {
+                "Name": "Panel-Administration-Users-Delete",
+                "Children": [
+                  {
+                    "Name": "User-Delete"
+                  },
+                  {
+                    "Name": "Panel-Administration-Users-View"
+                  }
+                ]
+              },
+              {
+                "Name": "Panel-Administration-Users-ResetPassword",
+                "Children": [
+                  {
+                    "Name": "User-ResetPassword"
+                  },
+                  {
+                    "Name": "Panel-Administration-Users-View"
+                  }
+                ]
+              },
+              {
+                "Name": "Panel-Administration-Users-Privileges",
+                "Children": [
+                  {
+                    "Name": "Panel-Administration-Users-Privileges-View",
+                    "Children": [
+                      {
+                        "Name": "User-Privilege-View"
+                      },
+                      {
+                        "Name": "Role-ViewMinimal"
+                      }
+                    ]
+                  },
+                  {
+                    "Name": "Panel-Administration-Users-Privileges-Save",
+                    "Children": [
+                      {
+                        "Name": "User-Privilege-Save"
+                      },
+                      {
+                        "Name": "Panel-Administration-Users-Privileges-View"
+                      }
+                    ]
+                  },
+                  {
+                    "Name": "Panel-Administration-Users-Privileges-Delete",
+                    "Children": [
+                      {
+                        "Name": "User-Privilege-Delete"
+                      },
+                      {
+                        "Name": "Panel-Administration-Users-Privileges-View"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Name": "Panel-Administration-Roles",
+            "Children": [
+              {
+                "Name": "Panel-Administration-Roles-View",
+                "Children": [
+                  {
+                    "Name": "Role-View"
+                  }
+                ]
+              },
+              {
+                "Name": "Panel-Administration-Roles-Save",
+                "Children": [
+                  {
+                    "Name": "Role-Save"
+                  },
+                  {
+                    "Name": "Panel-Administration-Roles-View"
+                  }
+                ]
+              },
+              {
+                "Name": "Panel-Administration-Roles-Delete",
+                "Children": [
+                  {
+                    "Name": "Role-Delete"
+                  },
+                  {
+                    "Name": "Panel-Administration-Roles-View"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   {
     "Name": "Identity",
     "Children": [
