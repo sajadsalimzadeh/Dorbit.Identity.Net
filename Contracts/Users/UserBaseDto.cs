@@ -29,6 +29,9 @@ public class UserBaseDto : IUserDto
     
     public string Message { get; set; }
     
+    public TimeSpan TimeZone { get; set; }
+    public string Locale { get; set; }
+
     public short MaxTokenCount { get; set; }
 
     public DateTime CreationTime { get; set; }
