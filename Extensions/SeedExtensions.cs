@@ -30,12 +30,19 @@ public static class SeedExtensions
                     var existsParent = allAccesses.FirstOrDefault(x => x.Name == access.Name && x.Parent?.Name == parent?.Name);
                     if (existsParent is not null)
                     {
+                        if (!string.IsNullOrWhiteSpace(access.Description) && existsParent.Description != access.Description)
+                        {
+                            existsParent.Description = access.Description;
+                            await accessRepository.UpdateAsync(existsParent);
+                        }
                         await ImportAsync(children, existsParent);
                     }
                     else
                     {
                         access.ParentId = parent?.Id;
                         var entity = await accessRepository.InsertAsync(access);
+                        entity.Parent = parent;
+                        allAccesses.Add(entity);
                         await ImportAsync(children, entity);
                     }
                 }

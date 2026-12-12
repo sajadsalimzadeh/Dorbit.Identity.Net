@@ -1,5 +1,65 @@
 [
   {
+    "Name": "Roles",
+    "Description": "نقش‌های آماده",
+    "Children": [
+      {
+        "Name": "Roles-Administration",
+        "Description": "نقش‌های راهبری سیستم",
+        "Children": [
+          {
+            "Name": "Roles-Administration-Administrator",
+            "Description": "راهبری سیستم - مدیر کاربران، نقش‌ها و دسترسی‌ها",
+            "Children": [
+              {
+                "Name": "Panel-Administration-Users",
+                "Description": "کاربران (راهبری سیستم)"
+              },
+              {
+                "Name": "Panel-Administration-Roles",
+                "Description": "نقش‌ها (راهبری سیستم)"
+              }
+            ]
+          },
+          {
+            "Name": "Roles-Administration-Users",
+            "Description": "راهبری سیستم - مدیریت کاربران",
+            "Children": [
+              {
+                "Name": "Panel-Administration-Users",
+                "Description": "کاربران (راهبری سیستم)"
+              }
+            ]
+          },
+          {
+            "Name": "Roles-Administration-Roles",
+            "Description": "راهبری سیستم - مدیریت نقش‌ها",
+            "Children": [
+              {
+                "Name": "Panel-Administration-Roles",
+                "Description": "نقش‌ها (راهبری سیستم)"
+              }
+            ]
+          },
+          {
+            "Name": "Roles-Administration-Privileges",
+            "Description": "راهبری سیستم - تخصیص دسترسی کاربران",
+            "Children": [
+              {
+                "Name": "Panel-Administration-Users-View",
+                "Description": "مشاهده کاربران (راهبری سیستم)"
+              },
+              {
+                "Name": "Panel-Administration-Users-Privileges",
+                "Description": "کاربران / مجوزهای اختصاصی (راهبری سیستم)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "Name": "Panel",
     "Children": [
       {
@@ -12,45 +72,57 @@
                 "Name": "Panel-Administration-Users-View",
                 "Children": [
                   {
-                    "Name": "User-View"
+                    "Name": "User-View",
+                    "Description": "مشاهده کاربران سامانه"
                   }
-                ]
+                ],
+                "Description": "مشاهده کاربران (راهبری سیستم)"
               },
               {
                 "Name": "Panel-Administration-Users-Save",
                 "Children": [
                   {
-                    "Name": "User-Save"
+                    "Name": "User-Save",
+                    "Description": "ثبت و ویرایش کاربران سامانه"
                   },
                   {
-                    "Name": "Panel-Administration-Users-View"
+                    "Name": "Panel-Administration-Users-View",
+                    "Description": "مشاهده کاربران (راهبری سیستم)"
                   },
                   {
-                    "Name": "Role-ViewMinimal"
+                    "Name": "Role-ViewMinimal",
+                    "Description": "مشاهده خلاصهٔ نقش‌های کاربران"
                   }
-                ]
+                ],
+                "Description": "ثبت و ویرایش کاربران (راهبری سیستم)"
               },
               {
                 "Name": "Panel-Administration-Users-Delete",
                 "Children": [
                   {
-                    "Name": "User-Delete"
+                    "Name": "User-Delete",
+                    "Description": "حذف کاربران سامانه"
                   },
                   {
-                    "Name": "Panel-Administration-Users-View"
+                    "Name": "Panel-Administration-Users-View",
+                    "Description": "مشاهده کاربران (راهبری سیستم)"
                   }
-                ]
+                ],
+                "Description": "حذف کاربران (راهبری سیستم)"
               },
               {
                 "Name": "Panel-Administration-Users-ResetPassword",
                 "Children": [
                   {
-                    "Name": "User-ResetPassword"
+                    "Name": "User-ResetPassword",
+                    "Description": "تنظیم دوبارهٔ کلمه عبور کاربر"
                   },
                   {
-                    "Name": "Panel-Administration-Users-View"
+                    "Name": "Panel-Administration-Users-View",
+                    "Description": "مشاهده کاربران (راهبری سیستم)"
                   }
-                ]
+                ],
+                "Description": "تنظیم دوبارهٔ کلمه عبور در کاربران (راهبری سیستم)"
               },
               {
                 "Name": "Panel-Administration-Users-Privileges",
@@ -59,38 +131,49 @@
                     "Name": "Panel-Administration-Users-Privileges-View",
                     "Children": [
                       {
-                        "Name": "User-Privilege-View"
+                        "Name": "User-Privilege-View",
+                        "Description": "مشاهده مجوزهای اختصاصی کاربران"
                       },
                       {
-                        "Name": "Role-ViewMinimal"
+                        "Name": "Role-ViewMinimal",
+                        "Description": "مشاهده خلاصهٔ نقش‌های کاربران"
                       }
-                    ]
+                    ],
+                    "Description": "مشاهده کاربران / مجوزهای اختصاصی (راهبری سیستم)"
                   },
                   {
                     "Name": "Panel-Administration-Users-Privileges-Save",
                     "Children": [
                       {
-                        "Name": "User-Privilege-Save"
+                        "Name": "User-Privilege-Save",
+                        "Description": "ثبت و ویرایش مجوزهای اختصاصی کاربران"
                       },
                       {
-                        "Name": "Panel-Administration-Users-Privileges-View"
+                        "Name": "Panel-Administration-Users-Privileges-View",
+                        "Description": "مشاهده کاربران / مجوزهای اختصاصی (راهبری سیستم)"
                       }
-                    ]
+                    ],
+                    "Description": "ثبت و ویرایش کاربران / مجوزهای اختصاصی (راهبری سیستم)"
                   },
                   {
                     "Name": "Panel-Administration-Users-Privileges-Delete",
                     "Children": [
                       {
-                        "Name": "User-Privilege-Delete"
+                        "Name": "User-Privilege-Delete",
+                        "Description": "حذف مجوزهای اختصاصی کاربران"
                       },
                       {
-                        "Name": "Panel-Administration-Users-Privileges-View"
+                        "Name": "Panel-Administration-Users-Privileges-View",
+                        "Description": "مشاهده کاربران / مجوزهای اختصاصی (راهبری سیستم)"
                       }
-                    ]
+                    ],
+                    "Description": "حذف کاربران / مجوزهای اختصاصی (راهبری سیستم)"
                   }
-                ]
+                ],
+                "Description": "کاربران / مجوزهای اختصاصی (راهبری سیستم)"
               }
-            ]
+            ],
+            "Description": "کاربران (راهبری سیستم)"
           },
           {
             "Name": "Panel-Administration-Roles",
@@ -99,37 +182,48 @@
                 "Name": "Panel-Administration-Roles-View",
                 "Children": [
                   {
-                    "Name": "Role-View"
+                    "Name": "Role-View",
+                    "Description": "مشاهده نقش‌های کاربران"
                   }
-                ]
+                ],
+                "Description": "مشاهده نقش‌ها (راهبری سیستم)"
               },
               {
                 "Name": "Panel-Administration-Roles-Save",
                 "Children": [
                   {
-                    "Name": "Role-Save"
+                    "Name": "Role-Save",
+                    "Description": "ثبت و ویرایش نقش‌های کاربران"
                   },
                   {
-                    "Name": "Panel-Administration-Roles-View"
+                    "Name": "Panel-Administration-Roles-View",
+                    "Description": "مشاهده نقش‌ها (راهبری سیستم)"
                   }
-                ]
+                ],
+                "Description": "ثبت و ویرایش نقش‌ها (راهبری سیستم)"
               },
               {
                 "Name": "Panel-Administration-Roles-Delete",
                 "Children": [
                   {
-                    "Name": "Role-Delete"
+                    "Name": "Role-Delete",
+                    "Description": "حذف نقش‌های کاربران"
                   },
                   {
-                    "Name": "Panel-Administration-Roles-View"
+                    "Name": "Panel-Administration-Roles-View",
+                    "Description": "مشاهده نقش‌ها (راهبری سیستم)"
                   }
-                ]
+                ],
+                "Description": "حذف نقش‌ها (راهبری سیستم)"
               }
-            ]
+            ],
+            "Description": "نقش‌ها (راهبری سیستم)"
           }
-        ]
+        ],
+        "Description": "راهبری سیستم"
       }
-    ]
+    ],
+    "Description": "دسترسی‌های پنل"
   },
   {
     "Name": "Identity",
@@ -141,90 +235,116 @@
             "Name": "User-View",
             "Children": [
               {
-                "Name": "User-ViewMinimal"
+                "Name": "User-ViewMinimal",
+                "Description": "مشاهده خلاصهٔ کاربران سامانه"
               },
               {
-                "Name": "Users-View"
+                "Name": "Users-View",
+                "Description": "مشاهده فهرست کاربران"
               }
-            ]
+            ],
+            "Description": "مشاهده کاربران سامانه"
           },
           {
-            "Name": "User-Save"
+            "Name": "User-Save",
+            "Description": "ثبت و ویرایش کاربران سامانه"
           },
           {
-            "Name": "User-Delete"
+            "Name": "User-Delete",
+            "Description": "حذف کاربران سامانه"
           },
           {
-            "Name": "User-DeActive"
+            "Name": "User-DeActive",
+            "Description": "غیرفعال کردن کاربر"
           },
           {
-            "Name": "User-Active"
+            "Name": "User-Active",
+            "Description": "فعال کردن کاربر"
           },
           {
-            "Name": "User-Tokens"
+            "Name": "User-Tokens",
+            "Description": "مشاهده نشست‌های کاربر"
           },
           {
-            "Name": "User-Message"
+            "Name": "User-Message",
+            "Description": "ارسال پیام به کاربر"
           },
           {
-            "Name": "User-ResetPassword"
+            "Name": "User-ResetPassword",
+            "Description": "تنظیم دوبارهٔ کلمه عبور کاربر"
           },
           {
             "Name": "User-Notification",
             "Children": [
               {
-                "Name": "PushNotifications-View"
+                "Name": "PushNotifications-View",
+                "Description": "مشاهده اعلان‌های ارسالی"
               }
-            ]
+            ],
+            "Description": "اعلان‌های کاربر"
           },
           {
             "Name": "User-Privilege",
             "Children": [
               {
-                "Name": "User-Privilege-View"
+                "Name": "User-Privilege-View",
+                "Description": "مشاهده مجوزهای اختصاصی کاربران"
               },
               {
-                "Name": "User-Privilege-Save"
+                "Name": "User-Privilege-Save",
+                "Description": "ثبت و ویرایش مجوزهای اختصاصی کاربران"
               },
               {
                 "Name": "User-Privilege-Delete",
                 "Children": [
                   {
-                    "Name": "Privilege"
+                    "Name": "Privilege",
+                    "Description": "مجوزهای کاربران"
                   }
-                ]
+                ],
+                "Description": "حذف مجوزهای اختصاصی کاربران"
               }
-            ]
+            ],
+            "Description": "مجوزهای اختصاصی کاربران"
           },
           {
-            "Name": "User-Api"
+            "Name": "User-Api",
+            "Description": "ایجاد توکن اتصال برنامه برای کاربر"
           },
           {
-            "Name": "User-Add"
+            "Name": "User-Add",
+            "Description": "افزودن کاربران سامانه"
           },
           {
-            "Name": "User-Edit"
+            "Name": "User-Edit",
+            "Description": "ویرایش کاربران سامانه"
           }
-        ]
+        ],
+        "Description": "کاربران سامانه"
       },
       {
-        "Name": "Access"
+        "Name": "Access",
+        "Description": "فهرست دسترسی‌ها"
       },
       {
         "Name": "Setting-Identity-Otp",
         "Children": [
           {
-            "Name": "Setting-Identity-Otp-TemplateCode"
+            "Name": "Setting-Identity-Otp-TemplateCode",
+            "Description": "تنظیم قالب پیامک رمز یک‌بارمصرف"
           }
-        ]
+        ],
+        "Description": "تنظیمات رمز یک‌بارمصرف"
       },
       {
         "Name": "Otp",
         "Children": [
           {
-            "Name": "Otp-View"
+            "Name": "Otp-View",
+            "Description": "مشاهده رمزهای یک‌بارمصرف"
           }
-        ]
+        ],
+        "Description": "رمزهای یک‌بارمصرف"
       },
       {
         "Name": "Role",
@@ -233,36 +353,47 @@
             "Name": "Role-View",
             "Children": [
               {
-                "Name": "Role-ViewMinimal"
+                "Name": "Role-ViewMinimal",
+                "Description": "مشاهده خلاصهٔ نقش‌های کاربران"
               },
               {
-                "Name": "Roles-View"
+                "Name": "Roles-View",
+                "Description": "مشاهده فهرست نقش‌ها"
               }
-            ]
+            ],
+            "Description": "مشاهده نقش‌های کاربران"
           },
           {
-            "Name": "Role-Save"
+            "Name": "Role-Save",
+            "Description": "ثبت و ویرایش نقش‌های کاربران"
           },
           {
-            "Name": "Role-Delete"
+            "Name": "Role-Delete",
+            "Description": "حذف نقش‌های کاربران"
           },
           {
-            "Name": "Role-Add"
+            "Name": "Role-Add",
+            "Description": "افزودن نقش‌های کاربران"
           },
           {
-            "Name": "Role-Edit"
+            "Name": "Role-Edit",
+            "Description": "ویرایش نقش‌های کاربران"
           }
-        ]
+        ],
+        "Description": "نقش‌های کاربران"
       },
       {
         "Name": "Token",
         "Children": [
           {
-            "Name": "Token-Terminate"
+            "Name": "Token-Terminate",
+            "Description": "خاتمه دادن به نشست کاربر"
           }
-        ]
+        ],
+        "Description": "نشست‌های کاربران"
       }
-    ]
+    ],
+    "Description": "کاربران و احراز هویت"
   },
   {
     "Name": "Framework",
@@ -274,12 +405,16 @@
             "Name": "Setting-Identity-Otp",
             "Children": [
               {
-                "Name": "Setting-Identity-Otp-TemplateCode"
+                "Name": "Setting-Identity-Otp-TemplateCode",
+                "Description": "تنظیم قالب پیامک رمز یک‌بارمصرف"
               }
-            ]
+            ],
+            "Description": "تنظیمات رمز یک‌بارمصرف"
           }
-        ]
+        ],
+        "Description": "تنظیمات"
       }
-    ]
+    ],
+    "Description": "امکانات مشترک"
   }
 ]
