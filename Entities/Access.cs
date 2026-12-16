@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 using Dorbit.Framework.Entities;
+using Dorbit.Framework.Entities.Abstractions;
 
 namespace Dorbit.Identity.Entities;
 

@@ -8,9 +8,9 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Dorbit.Identity.Databases;
 
-public class IdentityDbContext<TUserEntity>(DbContextOptions options, IServiceProvider serviceProvider) : EfDbContext(options, serviceProvider), IIdentityDbContext<TUserEntity> where TUserEntity : UserBase
+public class IdentityDbContext<TUserEntity>(DbContextOptions options, IServiceProvider serviceProvider)
+    : EfDbContext(options, serviceProvider), IIdentityDbContext<TUserEntity> where TUserEntity : UserBase
 {
-    
     public DbSet<Role> Roles { get; set; }
     public DbSet<Otp> Otps { get; set; }
     public DbSet<Token> Tokens { get; set; }
@@ -21,7 +21,7 @@ public class IdentityDbContext<TUserEntity>(DbContextOptions options, IServicePr
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
-        
+
         modelBuilder.Entity<TUserEntity>()
             .ToTable("User", "identity");
     }
@@ -30,12 +30,14 @@ public class IdentityDbContext<TUserEntity>(DbContextOptions options, IServicePr
     {
         if (typeof(TEntity) == typeof(UserBase))
         {
-            return Users.AsNoTracking().ExcludeSoftDelete(excludeDeleted).Cast<TEntity>();
+            var query = Users.AsNoTracking().Cast<TEntity>();
+            if (excludeDeleted) query = query.ExcludeSoftDelete();
+            return query.ExcludeArchive();
         }
 
         return base.DbSet<TEntity, TKey>(excludeDeleted);
     }
-    
+
     public UserBase CreateNewUser()
     {
         return Activator.CreateInstance<TUserEntity>();

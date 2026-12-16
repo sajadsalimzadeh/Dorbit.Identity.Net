@@ -6,6 +6,7 @@ using Dorbit.Framework.Attributes;
 using Dorbit.Framework.Contracts.Identities;
 using Dorbit.Framework.Contracts.Notifications;
 using Dorbit.Framework.Entities;
+using Dorbit.Framework.Entities.Abstractions;
 using Dorbit.Framework.Utils.Json;
 using Dorbit.Identity.Contracts.Users;
 using Microsoft.EntityFrameworkCore;
