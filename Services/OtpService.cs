@@ -11,7 +11,6 @@ using Dorbit.Identity.Contracts.Auth;
 using Dorbit.Identity.Contracts.Otps;
 using Dorbit.Identity.Entities;
 using Dorbit.Identity.Repositories;
-using Dorbit.Identity.Settings;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
 
@@ -97,14 +96,11 @@ public class OtpService(
         });
         if (request.Type == OtpType.Cellphone)
         {
-            var settingIdentityOtp = settingService.Get(new SettingIdentityOtp()
-            {
-                TemplateCode = "otp"
-            });
+            var otpTemplate = settingService.Get<string>(IdentitySettings.OtpTemplateType);
             await messageManager.SendAsync(new MessageSmsRequest()
             {
                 Receiver = request.Receiver,
-                TemplateType = settingIdentityOtp.TemplateCode,
+                TemplateType = otpTemplate,
                 Args = [otp.Code]
             });
         }
