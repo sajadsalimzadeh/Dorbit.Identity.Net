@@ -31,13 +31,7 @@ public class IdentityModule : IModule
     {
         return
         [
-            new SettingDefinition()
-            {
-                Key = IdentitySettings.OtpTemplateType,
-                Type = SettingType.String,
-                Access = "Setting-Identity-OtpTemplateType",
-                DefaultValue = "otp"
-            }
+            new SettingDefinition<string>(IdentitySettings.OtpTemplateType, "otp", "Setting-Identity-OtpTemplateType")
         ];
     }
 
