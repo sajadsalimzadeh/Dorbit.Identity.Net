@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Threading;
 using System.Threading.Tasks;
 using Dorbit.Framework.Attributes;
 using Dorbit.Framework.Contracts.Settings;
@@ -16,7 +17,7 @@ public class IdentityModule : IModule
     public Guid Id { get; } = Guid.Parse("9cc916ec-22e7-42d2-a3a9-6620db741bac");
     public string Name => "Identity";
     public string Version => "1.0.0";
-    
+
     public byte[] Encrypt(byte[] data)
     {
         return AesHelper.Encrypt(data);
@@ -35,7 +36,7 @@ public class IdentityModule : IModule
         ];
     }
 
-    public Task<List<string>> GetAllTranslationItemAsync()
+    public Task<List<string>> GetAllTranslationItemAsync(IServiceProvider serviceProvider, CancellationToken cancellationToken = default)
     {
         return Task.FromResult(new List<string>());
     }
