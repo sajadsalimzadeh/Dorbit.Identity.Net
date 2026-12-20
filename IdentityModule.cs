@@ -28,7 +28,7 @@ public class IdentityModule : IModule
         return AesHelper.Decrypt(data);
     }
 
-    public async Task<List<SettingDefinition>> GetAllSettingDefinitionAsync()
+    public List<SettingDefinition> GetAllSettingDefinition()
     {
         return
         [
